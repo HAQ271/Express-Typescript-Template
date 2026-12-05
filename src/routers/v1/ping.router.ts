@@ -7,7 +7,7 @@ import { pingSchema } from "../../validators/ping.validator";
 const pingRouter = express.Router();
 
 
-pingRouter.get('/', validateRequestBody(pingSchema), pingHandler);
+pingRouter.get('/', pingHandler);
 
 pingRouter.get('/health', (req, res) =>{
     res.status(200).send('OK');
